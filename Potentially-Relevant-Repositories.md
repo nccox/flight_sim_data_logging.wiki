@@ -37,6 +37,24 @@ This repository contains different examples of using the SimConnect API to contr
 ***
 
 
+# Interacting with FSUIPC
+
+### [voneiden / pyfsuipc](https://github.com/voneiden/pyfsuipc)
+
+Language: **Python**
+
+License: _None_
+
+Python 3 compatible Cython implementation of the FSUIPC_User library
+
+pyfsuipc is a Python 3 compatible Cython module that allows interfacing with FSUIPC via Pete Dowson's FSUIPC_User library.
+
+Currently the project is still in brainstorming phase, so expect things to change and break.
+
+
+***
+
+
 # Aircraft Performance
 
 ### [DarthVeder / talpa](https://github.com/DarthVeder/talpa)
