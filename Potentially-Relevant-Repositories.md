@@ -78,6 +78,74 @@ Runway overrun protection system for Flight Simulator X
 ***
 
 
+# Working with Aviation and Navigation Data Sources
+
+### [jlmcgraw / processFaaData](https://github.com/jlmcgraw/processFaaData)
+
+Language: **Perl**
+
+License: 
+
+Process free 28 day FAA NASR (National Airspace System Resources) data to create an sqlite database. Also creates the spatialite databases for the aviation map
+
+
+### [jlmcgraw / aviationMap](https://github.com/jlmcgraw/aviationMap)
+
+Language: **Shell**
+
+License: **GNU 3.0**
+
+An aeronautical/aviation map for QGIS created with freely available data from the FAA and other sources
+
+
+### [jlmcgraw / edai_data](https://github.com/jlmcgraw/edai_data)
+
+Language: **Shell**
+
+License: **GNU 3.0**
+
+Download all EDAI (External Data Access Initiative) data from the FAA. This includes everything necessary to recreate the enroute/IFR charts (airports, runways, navaids, airspace etc)
+
+
+### [jlmcraw / parseSigmets](https://github.com/jlmcgraw/parseSigmets)
+
+Language: **Perl**
+
+License: 
+
+Parse sigmets from FAA (aviationweather.gov) to extract their geometry
+
+
+### [jlmcraw / aviationMapMetarSigmetsAndTFRs](https://github.com/jlmcgraw/aviationMapMetarSigmetsAndTFRs)
+
+Language: **Perl**
+
+License: 
+
+AIRMET, SIGMET, METAR and TFR information and shapes for the aviationMaps project
+
+
+### [skarppi / finnish-aip](https://github.com/skarppi/finnish-aip)
+
+Language: **JavaScript**
+
+License: 
+
+Library for downloading and parsing Finnish Aeronautical Information Publication (AIP).
+
+
+### [jwkohnen / airac](https://github.com/jwkohnen/airac)
+
+Language: **Go**
+
+License: **Apache 2.0**
+
+a small Go library for calculating aviation AIRAC cycle dates
+
+
+***
+
+
 # Potentially Useful, Just Not Necessarily to This Project
 
 ### [pedro2555 / FSTimeSync](https://github.com/pedro2555/FSTimeSync)
@@ -192,3 +260,27 @@ Formerly known as the Virtual Airline Operations System.
 * [flight-simulator](https://github.com/topics/flight-simulator)
 
 * [p3d](https://github.com/topics/p3d)
+
+
+***
+
+# Not sure what they even do
+
+### [mitre / FMACM](https://github.com/mitre/FMACM)
+
+Language:  C++ 85.6%	 Shell 6.9%	 Python 3.8%	 Makefile 1.5%	 CMake 1.4%	 M4 0.4%	 Other 0.4%
+
+License: **Apache 2.0**
+
+An aircraft and control model for Flight Deck Interval Management MOPS testing by RTCA SC-186 members.
+
+
+### [jivoi / awesome-osint](https://github.com/jivoi/awesome-osint)
+
+A curated list of amazingly awesome open source intelligence tools and resources. Open-source intelligence (OSINT) is intelligence collected from publicly available sources. In the intelligence community (IC), the term "open" refers to overt, publicly available sources (as opposed to covert or clandestine sources)
+
+
+https://pypi.org/project/caelum/ - python library wrapper for various weather sources including NOAA GFS, EERE
+
+
+https://www.researchgate.net/publication/304490055_BlueSky_ATC_Simulator_Project_an_Open_Data_and_Open_Source_Approach
